@@ -64,7 +64,6 @@ Minha base é **Java e back-end** (Spring Boot, APIs REST, bancos relacionais e 
 </p>
 <p align="center">
   <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=VictorMorais777&theme=tokyonight"/>
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VictorMorais777&theme=tokyonight"/>
 </p>
 
 <p align="center">
